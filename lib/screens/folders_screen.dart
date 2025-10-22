@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'ffolder_model.dart';
-import 'screens/models/card_model.dart';
-import 'screens/repositories/folder_repository.dart';
-import 'screens/repositories/card_repository.dart';
-import 'screens/screens/cards_screen.dart';
+import '../models/folder_model.dart';
+import '../models/card_model.dart';
+import '../repositories/folder_repository.dart';
+import '../repositories/card_repository.dart';
+import '../screens/cards_screen.dart';
 
 class FoldersScreen extends StatefulWidget {
   const FoldersScreen({Key? key}) : super(key: key);
